@@ -1,0 +1,164 @@
+
+ Start         Length     Name                   Class
+ 0001:00000000 000000E7FH _TEXT                  CODE
+ 0002:00000000 0000001D8H _DATA                  DATA
+ 0002:000001D8 000000000H _TLSCBA                TLSCBA
+ 0002:000001D8 000000006H _INIT_                 INITDATA
+ 0002:000001DE 000000000H _INITEND_              INITDATA
+ 0002:000001DE 000000000H _EXIT_                 EXITDATA
+ 0002:000001DE 000000000H _EXITEND_              EXITDATA
+ 0002:000001E0 000000000H CONST                  CONST
+ 0002:000001E0 000000388H _BSS                   BSS
+ 0002:00000568 000000000H _BSSEND                BSS
+
+  Address         Publics by Name
+
+ 0001:000000D8  Idle @LruInterface@$bctr$qv
+ 0001:000000E4       @LruInterface@setStatus$qus
+ 0001:00000044       @sample_conditions$qv
+ 0001:000000A0       @sample_loops$qs
+ 0002:000001E4  Idle _codeValue
+ 0002:000001E0  Idle _condValue
+ 0001:00000E58       _cpu_id
+ 0001:00000E61  Idle _cpu_string
+ 0001:00000C0C       _exit
+ 0002:00000094       _firstEnter
+ 0001:00000E76       _fpu_type
+ 0002:000001E8  Idle _loopArray
+ 0002:00000210       _LruInt1
+ 0001:00000114       _main
+ 0001:00000158       _memcpy
+ 0001:00000DCC  Idle _msgCreateQ
+ 0001:00000E01  Idle _msgDeleteQ
+ 0001:00000E47       _msgNumMsgsQ
+ 0001:00000DF1       _msgOpenQ
+ 0001:00000E25  Idle _msgReceiveQ
+ 0001:00000E0F       _msgSendQ
+ 0001:000001AC       _printf
+ 0001:000002D2       _sprintf
+ 0001:0000017C       _strlen
+ 0001:000002AC       _strputn
+ 0001:00000E6D  Idle _sys_ver
+ 0002:0000008C  Idle _Time
+ 0001:000002F5  Idle _vsprintf
+ 0001:00000000  Idle __acrtused
+ 0002:000001C4       __atexitcnt
+ 0002:000004CC       __atexittbl
+ 0002:00000550       __C0argc
+ 0002:00000554       __C0argv
+ 0002:00000558  Idle __C0environ
+ 0001:00000C34  Idle __cexit
+ 0001:00000D98       __cleanup
+ 0001:000009FC       __control87
+ 0001:00000C47  Idle __c_exit
+ 0002:000001AC       __default87
+ 0001:00000B99       __ErrorExit
+ 0001:00000B74       __ErrorMessage
+ 0002:0000054C  Idle __ExcRegPtr
+ 0001:00000C20       __exit
+ 0002:000001C8  Idle __exitbuf
+ 0002:000001CC  Idle __exitfopen
+ 0002:000001D0  Idle __exitopen
+ 0002:000000C0       __fmode
+ 0002:000000C4  Idle __fmodeptr
+ 0001:00000A3C       __fpreset
+ 0001:0000019C       __initfmode
+ 0001:00000B5C       __initmatherr
+ 0001:00000C5C  Idle __init_exit_proc
+ 0001:00000B00       __matherr
+ 0001:00000B2C       __matherrl
+ 0002:000001B8  Idle __messagefile
+ 0002:00000148       __nextrealptr
+ 0002:00000090       __oscmd
+ 0002:000001B0       __pmatherr
+ 0002:000001B4       __pmatherrl
+ 0002:00000144       __realcvtptr
+ 0001:00000A36       __scanrslt
+ 0002:00000150       __scanrsltptr
+ 0001:00000A30       __scantod
+ 0002:0000014C       __scantodptr
+ 0001:00000CFE       __startup
+ 0002:00000564  Idle __stkbase
+ 0001:00000DB8       __terminate
+ 0001:00000B8B  Idle ___ErrorMessage
+ 0001:00000A74       ___longtoa
+ 0001:00000A2A       ___nextreal
+ 0001:00000A24       ___realcvt
+ 0001:00000AE5       ___utoa
+ 0001:0000039D       ___vprinter
+
+  Address         Publics by Value
+
+ 0001:00000000  Idle __acrtused
+ 0001:00000044       @sample_conditions$qv
+ 0001:000000A0       @sample_loops$qs
+ 0001:000000D8  Idle @LruInterface@$bctr$qv
+ 0001:000000E4       @LruInterface@setStatus$qus
+ 0001:00000114       _main
+ 0001:00000158       _memcpy
+ 0001:0000017C       _strlen
+ 0001:0000019C       __initfmode
+ 0001:000001AC       _printf
+ 0001:000002AC       _strputn
+ 0001:000002D2       _sprintf
+ 0001:000002F5  Idle _vsprintf
+ 0001:0000039D       ___vprinter
+ 0001:000009FC       __control87
+ 0001:00000A24       ___realcvt
+ 0001:00000A2A       ___nextreal
+ 0001:00000A30       __scantod
+ 0001:00000A36       __scanrslt
+ 0001:00000A3C       __fpreset
+ 0001:00000A74       ___longtoa
+ 0001:00000AE5       ___utoa
+ 0001:00000B00       __matherr
+ 0001:00000B2C       __matherrl
+ 0001:00000B5C       __initmatherr
+ 0001:00000B74       __ErrorMessage
+ 0001:00000B8B  Idle ___ErrorMessage
+ 0001:00000B99       __ErrorExit
+ 0001:00000C0C       _exit
+ 0001:00000C20       __exit
+ 0001:00000C34  Idle __cexit
+ 0001:00000C47  Idle __c_exit
+ 0001:00000C5C  Idle __init_exit_proc
+ 0001:00000CFE       __startup
+ 0001:00000D98       __cleanup
+ 0001:00000DB8       __terminate
+ 0001:00000DCC  Idle _msgCreateQ
+ 0001:00000DF1       _msgOpenQ
+ 0001:00000E01  Idle _msgDeleteQ
+ 0001:00000E0F       _msgSendQ
+ 0001:00000E25  Idle _msgReceiveQ
+ 0001:00000E47       _msgNumMsgsQ
+ 0001:00000E58       _cpu_id
+ 0001:00000E61  Idle _cpu_string
+ 0001:00000E6D  Idle _sys_ver
+ 0001:00000E76       _fpu_type
+ 0002:0000008C  Idle _Time
+ 0002:00000090       __oscmd
+ 0002:00000094       _firstEnter
+ 0002:000000C0       __fmode
+ 0002:000000C4  Idle __fmodeptr
+ 0002:00000144       __realcvtptr
+ 0002:00000148       __nextrealptr
+ 0002:0000014C       __scantodptr
+ 0002:00000150       __scanrsltptr
+ 0002:000001AC       __default87
+ 0002:000001B0       __pmatherr
+ 0002:000001B4       __pmatherrl
+ 0002:000001B8  Idle __messagefile
+ 0002:000001C4       __atexitcnt
+ 0002:000001C8  Idle __exitbuf
+ 0002:000001CC  Idle __exitfopen
+ 0002:000001D0  Idle __exitopen
+ 0002:000001E0  Idle _condValue
+ 0002:000001E4  Idle _codeValue
+ 0002:000001E8  Idle _loopArray
+ 0002:00000210       _LruInt1
+ 0002:000004CC       __atexittbl
+ 0002:0000054C  Idle __ExcRegPtr
+ 0002:00000550       __C0argc
+ 0002:00000554       __C0argv
+ 0002:00000558  Idle __C0environ
+ 0002:00000564  Idle __stkbase
